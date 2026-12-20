@@ -1,0 +1,9 @@
+node_modules/
+pnpm-lock.yaml
+*.map
+*.log
+.env
+*.pem
+*.key
+.DS_Store
+Thumbs.db
